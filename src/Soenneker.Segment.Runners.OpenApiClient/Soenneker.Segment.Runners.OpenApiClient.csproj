@@ -30,7 +30,7 @@
         <PackageReference Include="Soenneker.Kiota.Util" Version="11.0.220" />
         <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2803" />
         <PackageReference Include="Soenneker.OpenApi.Fixer" Version="11.0.472" />
-        <PackageReference Include="Soenneker.Utils.File.Download" Version="11.0.1900" />
+        <PackageReference Include="Soenneker.Utils.File.Download" Version="11.0.1901" />
         <PackageReference Include="Soenneker.Utils.Yaml" Version="11.0.284" />
     </ItemGroup>
 </Project>
